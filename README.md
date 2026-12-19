@@ -38,6 +38,7 @@ The solution/topic sync is generated with [LeetHub v2](https://github.com/arunbh
 | [0658-find-k-closest-elements](https://github.com/Anant23452/Leetcode-Dsa-js/tree/main/0658-find-k-closest-elements) |
 | [0680-valid-palindrome-ii](https://github.com/Anant23452/Leetcode-Dsa-js/tree/main/0680-valid-palindrome-ii) |
 | [0802-k-th-smallest-prime-fraction](https://github.com/Anant23452/Leetcode-Dsa-js/tree/main/0802-k-th-smallest-prime-fraction) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Anant23452/Leetcode-Dsa-js/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Stack
 |  |
 | ------- |
@@ -129,6 +130,7 @@ The solution/topic sync is generated with [LeetHub v2](https://github.com/arunbh
 | [1753-path-with-minimum-effort](https://github.com/Anant23452/Leetcode-Dsa-js/tree/main/1753-path-with-minimum-effort) |
 | [1762-furthest-building-you-can-reach](https://github.com/Anant23452/Leetcode-Dsa-js/tree/main/1762-furthest-building-you-can-reach) |
 | [1876-map-of-highest-peak](https://github.com/Anant23452/Leetcode-Dsa-js/tree/main/1876-map-of-highest-peak) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Anant23452/Leetcode-Dsa-js/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [4008-restore-finishing-order](https://github.com/Anant23452/Leetcode-Dsa-js/tree/main/4008-restore-finishing-order) |
 ## Binary Search
 |  |
@@ -235,6 +237,7 @@ The solution/topic sync is generated with [LeetHub v2](https://github.com/arunbh
 | [1032-satisfiability-of-equality-equations](https://github.com/Anant23452/Leetcode-Dsa-js/tree/main/1032-satisfiability-of-equality-equations) |
 | [1128-remove-all-adjacent-duplicates-in-string](https://github.com/Anant23452/Leetcode-Dsa-js/tree/main/1128-remove-all-adjacent-duplicates-in-string) |
 | [1737-maximum-nesting-depth-of-the-parentheses](https://github.com/Anant23452/Leetcode-Dsa-js/tree/main/1737-maximum-nesting-depth-of-the-parentheses) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Anant23452/Leetcode-Dsa-js/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Design
 |  |
 | ------- |
