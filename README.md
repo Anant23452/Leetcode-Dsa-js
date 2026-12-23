@@ -26,6 +26,7 @@ The solution/topic sync is generated with [LeetHub v2](https://github.com/arunbh
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/Anant23452/Leetcode-Dsa-js/tree/main/0023-merge-k-sorted-lists) |
+| [0025-reverse-nodes-in-k-group](https://github.com/Anant23452/Leetcode-Dsa-js/tree/master/0025-reverse-nodes-in-k-group) |
 | [0143-reorder-list](https://github.com/Anant23452/Leetcode-Dsa-js/tree/main/0143-reorder-list) |
 | [0206-reverse-linked-list](https://github.com/Anant23452/Leetcode-Dsa-js/tree/main/0206-reverse-linked-list) |
 ## Two Pointers
@@ -57,6 +58,7 @@ The solution/topic sync is generated with [LeetHub v2](https://github.com/arunbh
 ## Recursion
 |  |
 | ------- |
+| [0025-reverse-nodes-in-k-group](https://github.com/Anant23452/Leetcode-Dsa-js/tree/master/0025-reverse-nodes-in-k-group) |
 | [0143-reorder-list](https://github.com/Anant23452/Leetcode-Dsa-js/tree/main/0143-reorder-list) |
 | [0206-reverse-linked-list](https://github.com/Anant23452/Leetcode-Dsa-js/tree/main/0206-reverse-linked-list) |
 | [0224-basic-calculator](https://github.com/Anant23452/Leetcode-Dsa-js/tree/main/0224-basic-calculator) |
